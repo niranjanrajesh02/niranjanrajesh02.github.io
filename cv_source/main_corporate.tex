@@ -1,0 +1,235 @@
+%-------------------------
+% Academic CV: Niranjan Rajesh
+% Based on Jake Gutierrez's resume template (MIT), heavily restyled
+%-------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+%---------- PACKAGES ----------
+\usepackage[letterpaper,top=0.5in,bottom=0.5in,left=0.75in,right=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{microtype}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{marvosym}
+\usepackage{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1   % keeps the PDF machine-readable / ATS-parsable
+
+%---------- COLORS ----------
+% One accent colour, used for section headings, rules and links
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{footgray}{gray}{0.45}
+
+%---------- ICONS (self-contained vector icons; no icon font needed) -------
+%---------- ICONS (self-contained vector icons; no icon font needed) ----------
+% Shapes: Font Awesome Free 6.7.2 (CC BY 4.0, https://fontawesome.com/license/free)
+% Drawn as vector paths, so they add NO characters to the PDF text layer (ATS-safe).
+\usepackage{tikz}
+\usetikzlibrary{svg.path}
+\expandafter\def\csname icon@Envelope\endcsname{M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z}\expandafter\def\csname iconw@Envelope\endcsname{512}
+\expandafter\def\csname icon@Pin\endcsname{M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z}\expandafter\def\csname iconw@Pin\endcsname{384}
+\expandafter\def\csname icon@Globe\endcsname{M352 256c0 22.2-1.2 43.6-3.3 64l-185.3 0c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64l185.3 0c2.2 20.4 3.3 41.8 3.3 64zm28.8-64l123.1 0c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64l-123.1 0c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32l-116.7 0c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0l-176.6 0c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0L18.6 160C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192l123.1 0c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64L8.1 320C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6l176.6 0c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352l116.7 0zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6l116.7 0z}\expandafter\def\csname iconw@Globe\endcsname{512}
+\expandafter\def\csname icon@Github\endcsname{M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z}\expandafter\def\csname iconw@Github\endcsname{496}
+\expandafter\def\csname icon@Linkedin\endcsname{M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z}\expandafter\def\csname iconw@Linkedin\endcsname{448}
+\expandafter\def\csname icon@Scholar\endcsname{M390.9 298.5c0 0 0 .1 .1 .1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64h0c1.7-3.6 3.6-7.2 5.6-10.7c4.4-7.6 9.4-14.7 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3c33.6 0 64.6 11.1 89.6 29.9c9.1 6.9 17.4 14.7 24.8 23.5c5.6 6.6 10.6 13.8 15 21.3c2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0 512 202.7l-94.7 77.1z}\expandafter\def\csname iconw@Scholar\endcsname{512}
+\expandafter\def\csname icon@Pen\endcsname{M368.4 18.3L312.7 74.1 437.9 199.3l55.7-55.7c21.9-21.9 21.9-57.3 0-79.2L447.6 18.3c-21.9-21.9-57.3-21.9-79.2 0zM288 94.6l-9.2 2.8L134.7 140.6c-19.9 6-35.7 21.2-42.3 41L3.8 445.8c-3.8 11.3-1 23.9 7.3 32.4L164.7 324.7c-3-6.3-4.7-13.3-4.7-20.7c0-26.5 21.5-48 48-48s48 21.5 48 48s-21.5 48-48 48c-7.4 0-14.4-1.7-20.7-4.7L33.7 500.9c8.6 8.3 21.1 11.2 32.4 7.3l264.3-88.6c19.7-6.6 35-22.4 41-42.3l43.2-144.1 2.7-9.2L288 94.6z}\expandafter\def\csname iconw@Pen\endcsname{512}
+\makeatletter
+% \icon{Name}: scales with the current font size, sits on the text baseline
+\newcommand{\icon}[1]{%
+  \pgfmathsetmacro{\isc}{0.85*\f@size/512}%
+  \pgfmathsetmacro{\ibl}{-0.79*\f@size}%
+  \begin{tikzpicture}[x=1pt,y=1pt,baseline=\ibl pt]
+    \begin{scope}[scale=\isc,yscale=-1]
+    \path[use as bounding box] (0,0) rectangle (\csname iconw@#1\endcsname pt,512pt);
+    \expanded{\noexpand\path[fill=accent] svg "\csname icon@#1\endcsname";}
+    \end{scope}
+  \end{tikzpicture}}
+\makeatother
+% \ci{Icon}{text}: icon + small gap + text
+\newcommand{\ci}[2]{\icon{#1}\hspace{0.35em}#2}
+ 
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdftitle={Niranjan Rajesh, Resume},
+  pdfauthor={Niranjan Rajesh}
+}
+\urlstyle{same}
+
+%---------- PAGE STYLE ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+
+%---------- SECTION HEADINGS ----------
+\titleformat{\section}
+  {\color{accent}\bfseries\normalsize}
+  {}{0em}{\MakeUppercase}
+  [\vspace{-3pt}{\color{accent}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+%---------- LISTS ----------
+\setlist[itemize]{leftmargin=1.3em, itemsep=1pt, topsep=2pt, parsep=0pt, partopsep=0pt}
+\renewcommand{\labelitemi}{\scriptsize$\bullet$}
+
+% Bulleted list for achievements under an entry
+\newenvironment{bullets}{\small\begin{itemize}}{\end{itemize}\vspace{1pt}}
+
+% Un-bulleted list (honors, skills, references)
+\newenvironment{plainlist}{%
+  \small\begin{itemize}[leftmargin=0pt, label={}, itemsep=2pt, topsep=5pt]}{\end{itemize}}
+
+%---------- ENTRY MACROS ----------
+% Shared pattern for Education, Research, Teaching, Service:
+%   line 1: bold "what"  (degree / role / course)       ........ date (right)
+%   line 2: "where"      (institution / lab / dept)     ........ italic detail (right: location / advisor)
+% \entry{bold title}{right, line 1}{left, line 2}{right, line 2 (italic)}
+\newcommand{\entry}[4]{%
+  \par\needspace{3.5\baselineskip}\vspace{5pt}\noindent
+  \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\[1pt]
+    \small #3 & \small\itshape #4 \\
+  \end{tabular*}\par\nopagebreak\vspace{1pt}%
+}
+
+% \paper{title}{authors}{venue, year}{links}
+\newcommand{\paper}[4]{%
+  \par\needspace{3.5\baselineskip}\vspace{4pt}\noindent
+  {\raggedright\textbf{#1}\par}\nopagebreak
+  {\raggedright\small\textit{#2}\par}\nopagebreak
+  {\small #3\hfill #4\par}%
+}
+
+
+% \rentry{bold title}{where (small)}{date}: one-line entry for the 1-page resume
+\newcommand{\rentry}[3]{%
+  \par\needspace{3\baselineskip}\vspace{2.5pt}\noindent
+  \textbf{#1}\enspace\textbar\enspace{\small #2}\hfill #3\par\nopagebreak\vspace{0.5pt}}
+
+% \paperc{title}{authors}{venue and link}: two-line publication entry
+\newcommand{\paperc}[3]{%
+  \par\needspace{3\baselineskip}\vspace{2pt}\noindent
+  {\raggedright\textbf{#1}\par}\nopagebreak
+  \noindent{\small\textit{#2}\hfill #3\par}}
+
+% \award{text}{year}
+\newcommand{\award}[2]{\item #1\hfill #2}
+
+%-------------------------------------------
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  {\huge\bfseries\MakeUppercase{Niranjan Rajesh}}\\[7pt]
+  {\small
+  \href{mailto:nirajesh@ucsd.edu}{\ci{Envelope}{nirajesh@ucsd.edu}}
+  \enspace\textbar\enspace
+  \href{https://niranjanrajesh02.github.io/}{\ci{Globe}{niranjanrajesh02.github.io}}\\[3pt]
+  \href{https://github.com/niranjanrajesh02}{\ci{Github}{GitHub}}
+  \enspace\textbar\enspace
+  \href{https://www.linkedin.com/in/niranjan-rajesh-b5a413193/}{\ci{Linkedin}{LinkedIn}}
+  \enspace\textbar\enspace
+  {San Diego, CA}
+  \enspace\textbar\enspace
+  \href{https://scholar.google.com/citations?user=63ZLL7oAAAAJ&hl=en}{\ci{Scholar}{Scholar}}
+  \enspace\textbar\enspace
+  \href{https://medium.com/bits-and-neurons}{\ci{Pen}{Research Blog}}}
+\end{center}
+\vspace{-6pt}
+
+%---------- PROFILE ----------
+\section{Profile}
+{\small PhD student in Cognitive Science at UC San Diego with research experience in both deep learning and neuroscience. I study how intelligent systems perceive and represent the visual world, working with deep neural networks as well as brain recordings such as EEG and microelectrode array data. Seeking opportunities to apply this expertise in industry AI and clinical settings, or to build new, complementary skills beyond my field.\par}
+
+%---------- EDUCATION ----------
+\section{Education}
+\rentry{PhD in Cognitive Science}{University of California San Diego \textit{(Advisor: Prof. Meenakshi Khosla)}}{2025 -- Present}
+\rentry{B.S. (Hons.) and PG Diploma (DipASR) in Computer Science}{Ashoka University, Magna Cum Laude}{2020 -- 2024}
+
+%---------- RESEARCH ----------
+\section{Research Experience}
+
+\rentry{Graduate Student Researcher}{NeuroML Lab, University of California San Diego}{2025 -- Present}
+\begin{bullets}
+  \item Investigating mechanisms driving neural alignment between deep networks and brains
+  \item Designing a pipeline to isolate inductive biases in deep networks and compute their brain similarity
+  \item Studying sparsity and redundancy in the representational spaces of deep networks
+\end{bullets}
+
+\rentry{Graduate Student Researcher}{Natural Computation Lab, University of California San Diego}{2026 -- Present}
+\begin{bullets}
+  \item Building image-encoding models that predict EEG data from the human visual cortex
+  \item Characterizing computations underlying canonical visual event-related potential (ERP) components
+\end{bullets}
+
+\rentry{Research Assistant}{Centre for Neuroscience, Indian Institute of Science, Bangalore}{2024 -- 2025}
+\begin{bullets}
+  \item Investigated emergence of brain-like phenomena in deep networks by varying architecture, data, and training
+  \item Integrated behavioral data from 100+ participants with primate neural recordings to study aesthetic judgment
+\end{bullets}
+
+\rentry{Visiting Researcher}{BITS Pilani}{2023 -- 2024}
+\begin{bullets}
+  \item Ran experiments testing causal links between deep network representational geometry and behavior
+  \item Identified a link between class activation manifold dimensionality and adversarial robustness
+\end{bullets}
+
+\rentry{Undergraduate Research Intern}{Ashoka University}{2021 -- 2022}
+\begin{bullets}
+  \item Led development of an implicit-memory authentication system grounded in cognitive psychology
+  \item Conducted behavioral experiments with 120+ participants; results presented at AAAI-22, Vancouver
+\end{bullets}
+
+%---------- PUBLICATIONS ----------
+\section{Selected Publications}
+\paperc{Compressible Representations: Functional Spines in Deep Neural Networks}
+  {\textbf{N. Rajesh}, M. Khosla}
+  {NeurIPS, 2026\enspace\textperiodcentered\enspace\href{https://arxiv.org/abs/2611.31817}{paper}}
+\paperc{Adversarially-Robust Probes for Deep Networks}
+  {S. Ketha, N. Mummani, \textbf{N. Rajesh}, V. Ramaswamy}
+  {NeurIPS Reliable ML Workshop, 2025\enspace\textperiodcentered\enspace\href{https://openreview.net/forum?id=0MWW5zToNn}{paper}}
+\paperc{Brain-like Emergent Properties in Deep Networks}
+  {\textbf{N. Rajesh}, G. Jacob, S. P. Arun}
+  {Under Review\enspace\textperiodcentered\enspace\href{https://arxiv.org/abs/2411.16326}{preprint}}
+
+%---------- TEACHING & LEADERSHIP ----------
+\section{Teaching and Leadership}
+\rentry{Graduate Teaching Assistant}{Department of Cognitive Science, UC San Diego}{2026 -- Present}
+\begin{bullets}
+  \item COGS 108: Data Science in Practice (Winter \& Fall 2026); COGS 112: Humor (Spring 2026)
+\end{bullets}
+\rentry{Undergraduate Teaching Assistant}{Department of Computer Science, Ashoka University}{2022 -- 2024}
+\begin{bullets}
+  \item Taught Programming, Data Structures, Machine Learning, and NLP; 4.7/5.0 feedback (387 students)
+\end{bullets}
+\rentry{Co-founder and Chairperson}{IEEE Ashoka Student Branch}{2021 -- 2024}
+\begin{bullets}
+  \item Led a 36-member team hosting research workshops and Ashoka's first inter-university STEM festival (400+ participants)
+\end{bullets}
+
+%---------- SKILLS ----------
+\section{Skills}
+\begin{plainlist}
+  \item \textbf{Programming:} Python, MATLAB, C/C++, JavaScript, R
+  \item \textbf{AI/ML:} PyTorch, TensorFlow, CUDA, Hugging Face, scikit-learn, HPC (Slurm), NumPy, pandas, OpenCV
+  \item \textbf{Neuroscience:} Electrophysiological data analysis (EEG, multi-unit, ECoG), brain-model alignment
+\end{plainlist}
+
+%---------- HONORS ----------
+\section{Honors and Awards}
+\begin{plainlist}
+  \award{Silver Medal, Department of Computer Science, Ashoka University}{2024}
+  \award{Teaching Assistantship Excellence Award, Ashoka University}{2022, 2024}
+  \award{Travel Grant, International Interdisciplinary Computational Cognitive Science Summer School}{2023}
+\end{plainlist}
+
+\end{document}

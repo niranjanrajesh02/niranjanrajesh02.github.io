@@ -43,7 +43,7 @@ In recent work, we introduced a framework for identifying the subspace of a netw
   <li id="ref-frankle2019">Frankle, J., &amp; Carbin, M. (2019). The lottery ticket hypothesis: Finding sparse, trainable neural networks. <em>ICLR</em>. <a href="https://arxiv.org/abs/1803.03635" target="_blank" rel="noopener noreferrer">arXiv</a></li>
   <li id="ref-lake2017">Lake, B. M., Ullman, T. D., Tenenbaum, J. B., &amp; Gershman, S. J. (2017). Building machines that learn and think like people. <em>Behavioral and Brain Sciences</em>, 40, e253. <a href="https://doi.org/10.1017/S0140525X16001837" target="_blank" rel="noopener noreferrer">doi</a></li>
   <li id="ref-szegedy2014">Szegedy, C., Zaremba, W., Sutskever, I., Bruna, J., Erhan, D., Goodfellow, I., &amp; Fergus, R. (2014). Intriguing properties of neural networks. <em>ICLR</em>. <a href="https://arxiv.org/abs/1312.6199" target="_blank" rel="noopener noreferrer">arXiv</a></li>
-  <li id="ref-rajesh2026"><strong>Rajesh, N.</strong>, &amp; Khosla, M. (2026). Compressible representations: Functional spines in deep neural networks. <em>NeurIPS</em>. <a href="https://openreview.net/forum?id=El13WPr9FG" target="_blank" rel="noopener noreferrer">paper</a></li>
+  <li id="ref-rajesh2026"><strong>Rajesh, N.</strong>, &amp; Khosla, M. (2026). Compressible representations: Functional spines in deep neural networks. <em>NeurIPS</em>. <a href="https://arxiv.org/abs/2611.31817" target="_blank" rel="noopener noreferrer">arXiv</a></li>
   <li id="ref-rajesh2024"><strong>Rajesh, N.</strong>, Jacob, G., &amp; Arun, S. P. (2024). Brain-like emergent properties in deep networks. <em>Preprint</em>. <a href="https://arxiv.org/abs/2411.16326" target="_blank" rel="noopener noreferrer">arXiv</a></li>
 </ol>
 </details>

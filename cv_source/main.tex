@@ -1,0 +1,388 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{soul}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+\usepackage{charter}
+% 
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small#3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small#2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+
+\begin{center}
+    \textbf{\huge \scshape Niranjan Rajesh} \\ \vspace{4pt}
+    \href{mailto:nirajesh@ucsd.edu}{\underline{nirajesh@ucsd.edu}} $|$ 
+    \href{https://niranjanrajesh02.github.io/}{\ul{Personal Website}} $|$
+    \href{https://scholar.google.com/citations?user=63ZLL7oAAAAJ&hl=en}{\ul{Google Scholar}} $|$
+    \href{https://medium.com/bits-and-neurons}{\underline{Research Blog}}
+\end{center}
+% \begin{center}
+%     \textbf{Address:}
+%     \small 17F, Ramaniyam Isha, 11 OMR, Thoraipakkam, Chennai, 600097
+% \end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+      {University of California San Diego}{La Jolla, California}
+      {PhD in Cognitive Science}{2025 -- Present}\\
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{\textbf{GPA:} 4.00 out of 4.00}
+      \resumeItemListEnd
+      \vspace{-5pt}
+    \resumeSubheading
+      {Ashoka University}{Haryana, India}
+      {\href{https://www.ashoka.edu.in/programme/ashoka-scholars-programme-in-computer-science/}{Postgraduate Diploma in Advanced Studies (DipASR)} in Computer Science}{2023 -- 2024}\\
+      \vspace{1pt}
+      \resumeItemListStart
+        
+        \resumeItem{\textbf{Capstone Thesis:} Interpreting CNN Behaviour through Neural Manifolds}
+      \resumeItemListEnd
+      \vspace{-17pt}
+    \resumeSubheading
+      {}{}
+      {\href{https://www.ashoka.edu.in/programme/undergraduate-programme-in-computer-science/}{Bachelor of Science (Hons.) in Computer Science} }{2020 -- 2023}\\
+      \vspace{0pt}
+      \resumeItemListStart
+        \resumeItem{\textbf{GPA:} 3.88 out of 4.00 (Magna Cum Laude)}
+        \resumeItem{Additional Coursework in Biology, Neuroscience and Mathematics}
+      \resumeItemListEnd
+      \vspace{-3pt}
+
+  \resumeSubHeadingListEnd
+
+%-------PAPERS-------------------
+
+% \paper{title}{authors}{venue, year}{links}
+\newcommand{\paper}[4]{%
+  \noindent\textbf{#1}\\
+  \textit{#2}\\
+  #3 [\underline{#4}]\par\vspace{6pt}%
+}
+
+\section{Papers \& Presentations}
+
+\paper{Compressible Representations: Functional Spines in Deep Neural Networks}
+  {\textbf{N. Rajesh}, M. Khosla}
+  {Neural Information Processing Systems (NeurIPS), 2026}
+  {\href{https://arxiv.org/abs/2611.31817}{paper}}
+
+\paper{Adversarially-Robust Probes for Deep Networks}
+  {S. Ketha, N. Mummani, \textbf{N. Rajesh}, V. Ramaswamy}
+  {Reliable ML Workshop (NeurIPS Workshop), 2025}
+  {\href{https://openreview.net/forum?id=0MWW5zToNn}{paper}}
+
+\paper{Brain-like Emergent Properties in Deep Networks}
+  {\textbf{N. Rajesh}, G. Jacob, SP. Arun}
+  {Journal paper, under review}
+  {\href{https://arxiv.org/abs/2411.16326}{preprint}}
+
+\paper{Understanding CNN Behavior through Class Activation Manifolds}
+  {\textbf{N. Rajesh}, V. Ramaswamy, D. Gupta}
+  {Undergraduate Capstone Thesis, Ashoka University, 2024}
+  {\href{https://drive.google.com/file/d/1H850_2P8zd_ny3zZjSopTiBjuutfKxvv/view?usp=sharing}{manuscript},
+   \href{https://drive.google.com/file/d/1i5w_4OYKw0TbnIRHpyOAz2qibtGD-mHN/view?usp=sharing}{presentation}}
+
+\paper{Investigating Brain-like CNNs and Consequences}
+  {\textbf{N. Rajesh}, V. Ramaswamy, D. Gupta}
+  {Invited Presentation, IICCSSS T\"{u}bingen, 2023}
+  {\href{https://drive.google.com/file/d/1GAi_fztjMD8-mrqFYyPAec_5kRfaGAhJ/view?usp=sharing}{presentation}}
+
+\paper{NeuroCrypt: A Multimodal Coercion-Resistant Implicit Memory Authentication System}
+  {R. Satish, \textbf{N. Rajesh}, et al.}
+  {AAAI Conference on Artificial Intelligence (Student Abstract), 2022, Vancouver}
+  {\href{https://aaai.org/papers/13041-neurocrypt-coercion-resistant-implicit-memory-authentication-student-abstract/}{abstract}}
+
+
+%-----------RESEARCH EXPERIENCE-----------      
+\section{Research Positions}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+          {\textbf{Graduate Student Researcher} $|$ NeuroML Lab, University of California, San Diego}{2025 - Present}\\
+            \vspace{7pt}\textit{\small{Advisor: Prof. Meenakshi Khosla}}\vspace{-5pt}
+          \resumeItemListStart
+            \resumeItem{Investigating mechanisms contributing to the neural alignment between deep networks and brains}
+            \resumeItem{Developing a framework leveraging brain-model comparisons to understand mechanisms of the visual system}
+            \resumeItem{Studying the sparsity and redundancy of representational spaces in deep networks}
+          \resumeItemListEnd
+\resumeProjectHeading
+          {\textbf{Graduate Student Researcher} $|$ Natural Computation Lab, University of California, San Diego}{2026 - Present}\\
+            \vspace{7pt}\textit{\small{Advisor: Prof. Virginia de Sa}}\vspace{-5pt}
+          \resumeItemListStart
+            \resumeItem{Investigating the computations of cannonical vision Event Related Potential components in human EEG}
+            \resumeItem{Designing image-encoding models predicting EEG data from the visual cortex}
+          \resumeItemListEnd
+ \resumeProjectHeading
+          {\textbf{Research Assistant} $|$ Centre for Neuroscience, Indian Institute of Science, Bangalore}{2024 - 2025}\\
+            \vspace{7pt}\textit{\small{Advisor: Prof. SP Arun}}\vspace{-5pt}
+          \resumeItemListStart
+            \resumeItem{Investigated the emergence of brain-like phenomena in DNNs using internal network activations\\ and by varying architecture, training data and regime }
+            \resumeItem{Studied the contribution of perceptual and neural visual representations to aesthetic value judgement\\through a behavioral analysis of 100+ participants}
+          \resumeItemListEnd
+ \resumeProjectHeading
+          {\textbf{Visiting Researcher} $|$ Birla Institute of Technology and Science (BITS) Pilani}{2023 - 2024}\\
+            \vspace{7pt}\textit{\small{Advisor: Prof. Venkatakrishnan Ramaswamy}}\vspace{-5pt}
+          \resumeItemListStart
+            \resumeItem{Designed and carried out computational experiments to investigate causal relationships between\\ internal representational geometry of deep networks and their behaviour}
+            \resumeItem{Observed and documented link between class activation manifold dimensionality of networks and\\ their adversarial robustness}
+          \resumeItemListEnd
+ \resumeProjectHeading
+          {\textbf{Undergraduate Research Assistant} $|$ Mphasis Labs, Ashoka University}{2022 - 2023}\\
+            \vspace{7pt}\textit{\small{Advisor: Prof. Subhashis Banerjee}}\vspace{-5pt}
+          \resumeItemListStart
+            \resumeItem{Developed a suite of deep learning models to perform fine-grained cancer detection\\ and quantification in biopsy slides}
+            \resumeItem{Proposed and led design of novel active learning pipelines and sibling-network architectures\\ to overcome the data scarcity and class overlap}
+          \resumeItemListEnd
+ \resumeProjectHeading
+          {\textbf{Undergraduate Research Intern} $|$ Computer Science Department, Ashoka University}{May 2021 - August 2022}\\
+            \vspace{7pt}\textit{\small{Advisor: Prof. Debayan Gupta}}\vspace{-5pt}
+          \resumeItemListStart
+            \resumeItem{Designed an implicit-memory based authentication system based on cognitive psychology }
+            \resumeItem{Conducted behavioural experiments on 120+ participants to evaluate the effect\\of visual and auditory stimuli on extent of implicit learning in the system }
+            \resumeItem{Published and presented work in the AAAI-22 Student Abstract and Poster Program, Vancouver}
+          \resumeItemListEnd
+\resumeSubHeadingListEnd    
+
+\newcommand{\teachingEntry}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \multicolumn{2}{p{0.97\textwidth}}{\small #3} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+%----------- TEACHING -----------
+\section{Teaching}
+  \resumeSubHeadingListStart
+
+    % ---- UCSD (placeholders: duplicate one block per course) ----
+    \teachingEntry
+      {COGS-108 Data Science in Practice}{Winter, Fall 2026}
+      {Graduate Teaching Assistant, Department of Cognitive Science, UCSD}
+
+    \teachingEntry
+      {COGS-112 Humor}{Spring 2026}
+      {Graduate Teaching Assistant, Department of Cognitive Science, UCSD}
+
+    % ---- Ashoka University ----
+    \teachingEntry
+      {CS-2385 Natural Language Processing}{Spring 2024}
+      {Lead Teaching Assistant, Computer Science Department, Ashoka University}
+
+    \teachingEntry
+      {CS-1390 Introduction to Machine Learning}{Monsoon 2023}
+      {Undergraduate Teaching Assistant, Computer Science Department, Ashoka University}
+
+    \teachingEntry
+      {CS-1203 Data Structures}{Monsoon 2022}
+      {Undergraduate Teaching Assistant, Computer Science Department, Ashoka University}
+
+    \teachingEntry
+      {CS-1101 Introduction to Computer Programming}{Spring 2022}
+      {Undergraduate Teaching Assistant, Computer Science Department, Ashoka University}
+
+  \resumeSubHeadingListEnd
+  
+\section{Community Service and Extracurricular Activities}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{\href{https://edu.ieee.org/in-ashoka/}{IEEE Ashoka Student Branch}} $|$ Co-founder and Chairperson }{}
+          \resumeItemListStart
+            \resumeItem{Led a team of 36 members to organise technical and research workshops, community-building events,\\talks and seminars to advance and foster the STEM culture at Ashoka University}
+            \resumeItem{Ideated and organised Ashoka University's first ever inter-university STEM Festival: \href{https://chimera-ashoka.in/}{\textit{Chimera}}, with 400+\\ participants, 5 keynote talks, 6 scientific competitions, poster presentations, and panel discussions\\ in collaboration with the university's Biology, Computer Science and Physics Societies}
+            \resumeItem{Raised 600,000 INR through corporate and academic sponsorships and managed the budget allocation}
+          \resumeItemListEnd
+          
+    \resumeProjectHeading
+          {\textbf{NEEV: The Community Engagement Club } $|$ Core Team member and Curriculum Designer}{}
+          \resumeItemListStart
+            \resumeItem{Designed weekly science lesson plans for less-privileged primary-school students in rural Haryana}
+            \resumeItem{Investigated school environments and curricula in local villages to identify critical educational gaps,\\ enabling the development of targeted, impactful lesson plans to address challenges effectively}
+          \resumeItemListEnd 
+          
+
+      \resumeProjectHeading
+          {\textbf{\href{https://academy.neuromatch.io/}{Neuromatch Academy} 2021} $|$ \href{https://niranjanrajesh02.github.io/assets/pdf/NMA_Certificate.pdf}{Computational Neuroscience Certification}}{}
+          \resumeItemListStart
+            \resumeItem{Collaborated in a group project where we analysed Electrocorticography (ECoG) data to predict \\noise levels in visual stimuli shown to subjects using power-spectrum based regression analysis} 
+          \resumeItemListEnd  
+
+       
+    \resumeSubHeadingListEnd
+%
+
+%-----------Honours and Awards-----------
+\section{Honours and Awards}
+\small{
+\resumeItemListStart
+        \resumeItem{Silver Medal, CS Department, Ashoka University \textbf{2024}}
+        \resumeItem{Teaching Assistantship Excellence Award \textbf{2022, 2024}}
+        \resumeItem{Travel Grant, International Interdisciplinary Computational Cognitive Science Summer School  \textbf{2023}}
+        \resumeItem{Dean's List for Academic Recognition (3.65+ semester GPA) \textbf{all semesters, 2020-24}}
+        \resumeItem{A-Levels High School Distinction \textbf{2020}}
+        \resumeItem{HSK Mandarin Level 3 Proficiency \textbf{2018}}
+        % \resumeItem{Duke of Edinburgh International Award (Silver and Bronze) \textbf{2018}}
+\resumeItemListEnd
+}
+
+
+%-----------Skills and Interests-----------
+\section{Technical Skills and Interests}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+     \item{
+     \textbf{Programming Languages}{: Python, MATLAB, JavaScript C/C++}  
+     }
+     \item{
+     \textbf{Human Languages}{: English, Hindi, Malayalam, Tamil, French, Mandarin}
+     }
+     \item{
+     \textbf{Tools and Libraries}{: High Performance Computing, PyTorch, TensorFlow, scikit-learn, SciPy, Keras, OpenCV, pandas, NumPy, Matplotlib, Git, \LaTeX, NodeJS}
+
+     }
+     \item{
+      \textbf{Interests}: Deep Learning, Computer Vision, Biological Vision, Computational Neuroscience, Teaching, Sitcoms
+     }
+    }
+   
+ \end{itemize}
+
+
+
+
+
+ 
+%-----------References-----------
+\section{References}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+
+        \item{\href{https://cogsci.ucsd.edu/people/faculty/meenakshi-khosla.html}{\textbf{Professor Meenakshi Khosla}}
+         $|$ Assistant Professor, Cognitive Science Department, UCSD
+        }
+        \item{\href{https://cogsci.ucsd.edu/people/faculty/virginia-de-sa.html}{\textbf{Professor Virginia de Sa }}
+         $|$ Professor, Cognitive Science Department, UCSD
+        }
+        
+        \item{\href{https://cns.iisc.ac.in/people/sp-arun/}{\textbf{Professor SP Arun}}
+         $|$ Professor, Centre for Neuroscience, IISc Bangalore
+        }
+        \item{\href{https://www.ashoka.edu.in/profile/debayan-gupta/}{\textbf{Professor Debayan Gupta}}
+          $|$ Associate Professor of Computer Science, Ashoka University 
+         }
+        \item{
+        \href{https://www.bits-pilani.ac.in/hyderabad/dr-venkatakrishnan-ramaswamy}{\textbf{Professor Venkat Ramaswamy}} $|$ Associate Professor of Computer Science and AI, BITS Pilani University 
+
+    }
+    }
+
+
+\end{itemize}
+
+     
+    
+
+%-------------------------------------------
+\end{document}

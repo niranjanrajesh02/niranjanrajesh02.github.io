@@ -9,7 +9,7 @@ papers:
     venue: "Neural Information Processing Systems (NeurIPS)"
     year: 2026
     links:
-      paper: https://openreview.net/forum?id=El13WPr9FG
+      paper: https://arxiv.org/abs/2611.31817
 
   - title: "Adversarially-Robust Probes for Deep Networks"
     authors: "S. Ketha, N. Mummani, N. Rajesh, V. Ramaswamy"

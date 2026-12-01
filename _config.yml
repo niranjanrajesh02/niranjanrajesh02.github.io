@@ -187,6 +187,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - cv_source
 keep_files:
   - CNAME
   - .nojekyll
