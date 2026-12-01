@@ -9,7 +9,7 @@ Personal academic website of Niranjan Rajesh, built with [Jekyll](https://jekyll
 | Bio / homepage | `_pages/about.md` |
 | Research interests | `_pages/research.md` |
 | Publication list | `_data/publications.yml` |
-| CV & résumé PDFs | `assets/pdf/` (file names set in `_pages/cv.md`) |
+| CV & résumé PDFs | `assets/pdf/` (file names set in `_pages/cv.md`); LaTeX sources in `cv_source/` |
 | Teaching / talks | `_pages/misc.md` |
 | Colors | `_sass/_variables.scss`, `_sass/_themes.scss` |
 | Site-wide settings, SEO | `_config.yml` |
